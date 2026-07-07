@@ -1,0 +1,59 @@
+:root {
+    --suaCor: #e20044;
+    --textoBranco: #fff;
+    --preto: #000;
+}
+
+/* tema claro */
+.light-theme,
+body {
+    color: var(--preto);
+    background: var(--suaCor);
+}
+
+/* tema escuro */
+.dark-theme,
+body {
+    color: var(--suaCor);
+    background: var(--preto);
+}
+
+/* estilizando botão de mudar tema */
+#botao {
+    background: var(--textoBranco);
+    top: 20px;
+    left: 250px;
+    height: 5rem;
+    width: 5rem;
+    border-radius: 5%;
+    border: 2px solid #000000;
+}
+
+/* estilizando a página web da nossa aplicação */
+body {
+    font-family: 'Courier New', Courier, monospace;
+    color: var(--textoBranco);
+    font-weight: bold;
+}
+
+/* centralizando o título e mensagem */
+h1 {
+    text-align: center;
+}
+
+#mensagem {
+    text-align: center;
+}
+
+/* centralizando container (lista) */
+.container-lista {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* estilizando a lista */
+.lista {
+    list-style: square;
+}
